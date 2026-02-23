@@ -1,0 +1,17 @@
+# Generated output files
+topology-report.md
+apply-irq-affinity.sh
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
